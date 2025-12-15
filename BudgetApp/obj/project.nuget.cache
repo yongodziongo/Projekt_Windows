@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "O2hR91/j8zg=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\yongodziongo\\RiderProjects\\BudgetApp\\BudgetApp\\BudgetApp.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\yongodziongo\\.nuget\\packages\\system.windows.forms.datavisualization\\1.0.0-prerelease.20110.1\\system.windows.forms.datavisualization.1.0.0-prerelease.20110.1.nupkg.sha512"
+  ],
+  "logs": []
+}
