@@ -1,20 +1,20 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\yongodziongo\\RiderProjects\\BudgetApp\\BudgetApp\\BudgetApp.csproj": {}
+    "C:\\Users\\Maciek\\RiderProjects\\Projekt_Windows\\BudgetApp\\BudgetApp.csproj": {}
   },
   "projects": {
-    "C:\\Users\\yongodziongo\\RiderProjects\\BudgetApp\\BudgetApp\\BudgetApp.csproj": {
+    "C:\\Users\\Maciek\\RiderProjects\\Projekt_Windows\\BudgetApp\\BudgetApp.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\yongodziongo\\RiderProjects\\BudgetApp\\BudgetApp\\BudgetApp.csproj",
+        "projectUniqueName": "C:\\Users\\Maciek\\RiderProjects\\Projekt_Windows\\BudgetApp\\BudgetApp.csproj",
         "projectName": "BudgetApp",
-        "projectPath": "C:\\Users\\yongodziongo\\RiderProjects\\BudgetApp\\BudgetApp\\BudgetApp.csproj",
-        "packagesPath": "C:\\Users\\yongodziongo\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\yongodziongo\\RiderProjects\\BudgetApp\\BudgetApp\\obj\\",
+        "projectPath": "C:\\Users\\Maciek\\RiderProjects\\Projekt_Windows\\BudgetApp\\BudgetApp.csproj",
+        "packagesPath": "C:\\Users\\Maciek\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\Maciek\\RiderProjects\\Projekt_Windows\\BudgetApp\\obj\\",
         "projectStyle": "PackageReference",
         "configFilePaths": [
-          "C:\\Users\\yongodziongo\\AppData\\Roaming\\NuGet\\NuGet.Config"
+          "C:\\Users\\Maciek\\AppData\\Roaming\\NuGet\\NuGet.Config"
         ],
         "originalTargetFrameworks": [
           "net9.0-windows"
@@ -44,6 +44,14 @@
         "net9.0-windows7.0": {
           "targetAlias": "net9.0-windows",
           "dependencies": {
+            "HIC.System.Windows.Forms.DataVisualization": {
+              "target": "Package",
+              "version": "[1.0.1, )"
+            },
+            "System.Data.SqlClient": {
+              "target": "Package",
+              "version": "[4.9.0, )"
+            },
             "System.Windows.Forms.DataVisualization": {
               "target": "Package",
               "version": "[1.0.0-prerelease.20110.1, )"
@@ -68,7 +76,7 @@
               "privateAssets": "none"
             }
           },
-          "runtimeIdentifierGraphPath": "C:\\Users\\yongodziongo\\.dotnet\\sdk\\9.0.200/PortableRuntimeIdentifierGraph.json"
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.200/PortableRuntimeIdentifierGraph.json"
         }
       }
     }
