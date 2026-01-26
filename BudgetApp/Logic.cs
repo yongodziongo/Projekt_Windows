@@ -65,6 +65,40 @@ namespace AplikacjaBudzetowaGUI
                 ZapiszDane();
             }
         }
+        
+        public void EdytujTransakcje(Transakcja zmienionaTransakcja)
+        {
+            var staryWpis = Transakcje.FirstOrDefault(x => x.Id == zmienionaTransakcja.Id);
+            if (staryWpis != null)
+            {
+                staryWpis.Kwota = zmienionaTransakcja.Kwota;
+                staryWpis.Opis = zmienionaTransakcja.Opis;
+                staryWpis.KategoriaNazwa = zmienionaTransakcja.KategoriaNazwa;
+                staryWpis.Typ = zmienionaTransakcja.Typ;
+                // Daty zazwyczaj nie zmieniamy przy prostej edycji, ale można:
+                staryWpis.Data = zmienionaTransakcja.Data; 
+            
+                ZapiszDane();
+            }
+        }
+    
+        
+        public void EksportujDoCSV(string sciezka)
+        {
+            using (StreamWriter sw = new StreamWriter(sciezka))
+            {
+                // Nagłówek kolumn
+                sw.WriteLine("ID;Data;Typ;Kategoria;Opis;Kwota");
+
+                // Dane
+                foreach (var t in Transakcje)
+                {
+                    string linia = $"{t.Id};{t.Data:yyyy-MM-dd HH:mm};{t.Typ};{t.KategoriaNazwa};{t.Opis};{t.Kwota}";
+                    sw.WriteLine(linia);
+                }
+            }
+        }
+        
 
         public decimal Bilans()
         {
